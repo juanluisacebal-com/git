@@ -1,12 +1,16 @@
 [submodule "airflow2"]
 	path = airflow2
 	url = https://github.com/juanluisacebal-com/airflow2.git
+	shallow = true
 [submodule "airflow3"]
 	path = airflow3
 	url = https://github.com/juanluisacebal-com/airflow3.git
+	shallow = true
 [submodule "docker"]
 	path = docker
 	url = https://github.com/juanluisacebal-com/docker.git
+	shallow = true
 [submodule "mlflow"]
 	path = mlflow
 	url = https://github.com/juanluisacebal-com/mlflow.git
+	shallow = true
